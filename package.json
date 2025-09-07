@@ -1,0 +1,31 @@
+{
+  "name": "tamimipeb-skylar-v1",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch --clear-screen=false src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^0.3.74",
+    "@langchain/langgraph": "^0.4.9",
+    "@langchain/langgraph-supervisor": "^0.0.19",
+    "@langchain/openai": "^0.6.11",
+    "dotenv": "^17.2.2",
+    "nodemailer": "^7.0.6",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "@types/nodemailer": "^7.0.1",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}

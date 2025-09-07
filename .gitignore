@@ -1,0 +1,17 @@
+# VS / .NET
+.vs/
+bin/
+obj/
+
+# Node / web
+node_modules/
+dist/
+build/
+
+# Common
+*.user
+*.suo
+*.cache
+*.log
+.env
+.vscode/
